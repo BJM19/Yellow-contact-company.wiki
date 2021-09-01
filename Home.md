@@ -9,3 +9,6 @@ Yellow company está basada en la aplicación Microsoft Teams, la diferencia es 
 Yellow company es una forma de ponerse en contacto con cualquier persona de la empresa más fácilmente. Según la descripción de la persona, sabrá exactamente si esta es la persona con la que necesita hablar.
 
 Ayuda a cubrir las necesidades provocadas por la pandemia provocada por el covid-19, en cuyo caso es más difícil para todos saber con quién comunicarse y a quién buscar en modo de trabajo virtual para solucionar las necesidades.
+
+![](https://github.com/BJM19/Yellow-contact-company/blob/main/img/img2.png)
+![](https://github.com/BJM19/Yellow-contact-company/blob/main/img/img1.png)
