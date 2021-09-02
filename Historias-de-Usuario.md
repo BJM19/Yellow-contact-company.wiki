@@ -1,3 +1,6 @@
+# Historias de usuario
+![](https://github.com/BJM19/Yellow-contact-company/blob/main/img/img3.PNG)
+
 # ADMINISTRADOR
 ## Adicionar area
 COMO administrador.
