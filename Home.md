@@ -1,5 +1,13 @@
 # Welcome to the Yellow-contact-company wiki!
 ## Version 1.0
+## Integrantes
+
+Mateo Quintero
+
+Brayan Jiménez
+
+Kevin Garzón
+
 # ¿ Que es Yellow company ?
 Yellow contact company es una aplicación web que puede ayudarlo a buscar información sobre los usuarios de la misma empresa con mayor facilidad. También cuenta con un sistema de chat en tiempo real para contactar a diferentes personas que trabajan en la empresa.
 
