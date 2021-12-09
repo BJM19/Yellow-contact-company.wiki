@@ -1,1 +1,1 @@
-![](https://github.com/BJM19/Yellow-contact-company/blob/main/img/despliegue.PNG)ppp
+![](https://github.com/BJM19/Yellow-contact-company/blob/main/img/despliegue.PNG)
